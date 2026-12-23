@@ -1,0 +1,10 @@
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+~*.lck
+_*.tmp
+fp-info-cache
+*.kicad_sch~
+*.kicad_pcb~
