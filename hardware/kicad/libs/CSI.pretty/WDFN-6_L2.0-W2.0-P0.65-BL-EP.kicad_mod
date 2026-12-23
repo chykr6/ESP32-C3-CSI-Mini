@@ -226,7 +226,7 @@
 		(uuid "606a3731-6b8f-4963-9a05-8143283f59a9")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/CSI.3dshapes/WDFN-6_L2.0-W2.0-H0.8-P0.65.step"
+	(model "${KIPRJMOD}/libs/CSI.3dshapes/WDFN-6_L2.0-W2.0-H0.8-P0.65.step"
 		(offset
 			(xyz 0 0 0)
 		)

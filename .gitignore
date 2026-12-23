@@ -8,3 +8,17 @@ _*.tmp
 fp-info-cache
 *.kicad_sch~
 *.kicad_pcb~
+/dist/
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+*.bin
+*.elf
+*.map
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+*-pos.csv
+*CPL*.csv

@@ -206,7 +206,7 @@
 		(uuid "bd8166cb-8fc1-4b2f-9bde-17655ac40dd8")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/CSI.3dshapes/ANT-SMD_L3.2-W1.6-H1.3.step"
+	(model "${KIPRJMOD}/libs/CSI.3dshapes/ANT-SMD_L3.2-W1.6-H1.3.step"
 		(offset
 			(xyz 0 0 0)
 		)
